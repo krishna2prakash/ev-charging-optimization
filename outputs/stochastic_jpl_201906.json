@@ -1,0 +1,72 @@
+{
+  "site": "jpl",
+  "year": 2019,
+  "month": 6,
+  "budget": 100000.0,
+  "cap_base_kW": 50.0,
+  "n_scenarios": 6,
+  "stochastic": {
+    "n_ports": 25,
+    "upgrade": 1,
+    "capacity_kW": 150.0,
+    "capital_spent": 100000.0,
+    "expected_served_kWh": 431.99418892595895,
+    "mip_gap_used": 0.0001,
+    "n_scenarios": 6
+  },
+  "per_scenario": [
+    {
+      "day": "2019-10-29",
+      "regime": "growth",
+      "total_kWh": 1011.1049913647879,
+      "served_kWh": 772.7148327536768,
+      "served_frac": 0.7642280864528891
+    },
+    {
+      "day": "2020-01-16",
+      "regime": "growth",
+      "total_kWh": 1057.3488071893446,
+      "served_kWh": 806.2568071893447,
+      "served_frac": 0.7625268045012931
+    },
+    {
+      "day": "2020-04-23",
+      "regime": "collapse",
+      "total_kWh": 131.576,
+      "served_kWh": 131.576,
+      "served_frac": 1.0
+    },
+    {
+      "day": "2020-04-28",
+      "regime": "collapse",
+      "total_kWh": 249.659,
+      "served_kWh": 249.659,
+      "served_frac": 1.0
+    },
+    {
+      "day": "2021-03-02",
+      "regime": "recovery",
+      "total_kWh": 316.85343117101263,
+      "served_kWh": 316.8534311710126,
+      "served_frac": 0.9999999999999998
+    },
+    {
+      "day": "2021-03-05",
+      "regime": "recovery",
+      "total_kWh": 314.90506244171695,
+      "served_kWh": 314.9050624417169,
+      "served_frac": 0.9999999999999998
+    }
+  ],
+  "ws_value_kWh": 431.99418892595844,
+  "mean_value_plan": {
+    "rep_day": "2021-03-02",
+    "n_ports": 15,
+    "upgrade": 0
+  },
+  "eev_kWh": 352.9991889259583,
+  "EVPI_kWh": -5.115907697472721e-13,
+  "EVPI_pct": -1.1842538229951874e-13,
+  "VSS_kWh": 78.99500000000063,
+  "VSS_pct": 18.286125606550662
+}
