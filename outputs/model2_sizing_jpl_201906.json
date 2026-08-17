@@ -1,0 +1,24 @@
+{
+  "n_ports": 31,
+  "upgrade": 1,
+  "capacity_kW": 150.0,
+  "capital_spent": 118000.0,
+  "budget": 120000.0,
+  "budget_used_pct": 98.33333333333333,
+  "n_accepted": 985,
+  "n_sessions": 1386,
+  "served_fraction": 0.859609794710892,
+  "served_kWh": 17225.222730326113,
+  "total_kWh": 20038.420730326114,
+  "objective": 17225.222730326117,
+  "n_max": 53,
+  "mip_gap_used": 0.01,
+  "budget_input": 120000.0,
+  "cap_base_kW": 50.0,
+  "schedule_check": {
+    "peak_kW": 84.00595348837236,
+    "total_bill": 2807.777380126382,
+    "unmet_kWh": 0.0,
+    "schedulable": true
+  }
+}
