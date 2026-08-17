@@ -1,0 +1,43 @@
+{
+  "site": "jpl",
+  "date": "2019-06-27",
+  "capacity_kW": 150.0,
+  "n_sessions": 77,
+  "energy_to_deliver_kWh": 1090.0013255093813,
+  "naive": {
+    "energy_cost_day": 53.15934159324573,
+    "peak_kW": 269.4559999999999,
+    "monthly_demand_charge_if_peak_day": 6310.659519999998,
+    "energy_delivered_kWh": 1090.0013255093813
+  },
+  "optimal": {
+    "energy_cost_day": 53.450464556511086,
+    "peak_kW": 80.46424489795935,
+    "monthly_demand_charge_if_peak_day": 1884.472615510208,
+    "energy_delivered_kWh": 1090.0013255093813,
+    "unmet_kWh": 0.0,
+    "P_peak_var": 80.4642448979592,
+    "objective": 1937.9230800667156,
+    "is_milp": false,
+    "n_binaries": 0
+  },
+  "energy_saving_day_usd": -0.2911229632653587,
+  "demand_saving_month_usd": 4426.18690448979,
+  "combined_saving_usd": 4425.895781526525,
+  "saving_pct": 69.54779634344366,
+  "peak_reduction_kW": 188.99175510204054,
+  "milp": {
+    "energy_cost_day": 53.45043573705526,
+    "peak_kW": 80.67295238095481,
+    "monthly_demand_charge_if_peak_day": 1889.3605447619618,
+    "energy_delivered_kWh": 1089.9803255093814,
+    "unmet_kWh": 0.020999999999998353,
+    "P_peak_var": 80.6729523809524,
+    "objective": 1944.9109804989603,
+    "is_milp": true,
+    "n_binaries": 2323,
+    "active_slot_count": 717,
+    "total_switches": 289
+  },
+  "integrality_gap_usd": 6.9879004322447145
+}

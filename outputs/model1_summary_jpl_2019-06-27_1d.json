@@ -1,0 +1,29 @@
+{
+  "site": "jpl",
+  "start": "2019-06-27",
+  "n_days": 1,
+  "capacity_kW": 150.0,
+  "n_sessions": 77,
+  "energy_kWh": 1090.0013255093813,
+  "naive": {
+    "energy_cost": 53.15934159324573,
+    "peak_kW": 269.4559999999999,
+    "demand_charge": 6310.659519999998,
+    "total_bill": 6363.818861593244,
+    "energy_delivered_kWh": 1090.0013255093813
+  },
+  "optimal": {
+    "energy_cost": 53.450464556511086,
+    "peak_kW": 80.46424489795935,
+    "demand_charge": 1884.472615510208,
+    "total_bill": 1937.9230800667192,
+    "energy_delivered_kWh": 1090.0013255093813,
+    "unmet_kWh": 0.0,
+    "objective": 1937.9230800667156,
+    "is_milp": false,
+    "n_binaries": 0
+  },
+  "saving_usd": 4425.895781526525,
+  "saving_pct": 69.54779634344366,
+  "peak_reduction_kW": 188.99175510204054
+}
