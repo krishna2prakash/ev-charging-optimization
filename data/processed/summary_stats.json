@@ -1,0 +1,26 @@
+{
+  "total_sessions": 64198,
+  "sessions_by_site": {
+    "jpl": 33634,
+    "caltech": 30564
+  },
+  "date_range": [
+    "2018-04-25",
+    "2021-09-13"
+  ],
+  "total_kWh_delivered": 741514.7540088496,
+  "avg_kWh_per_session": 11.550433876582598,
+  "median_kWh_per_session": 8.973544952208204,
+  "avg_dwell_hours": 6.348339460211637,
+  "median_dwell_hours": 6.266944444444444,
+  "avg_power_kW": 2.403040155338341,
+  "weekend_share": 0.08478457272812237,
+  "peak_concurrency_overall": 52,
+  "p95_concurrency": 52.0,
+  "p99_concurrency": 52.0,
+  "sessions_with_user_input": 46987,
+  "share_with_user_input": 0.7319075360603134,
+  "avg_kWh_requested": 24.69720982399387,
+  "avg_requested_vs_delivered_kWh": 11.481452380165196,
+  "share_stayed_past_requested_departure": 0.6128503628663248
+}
